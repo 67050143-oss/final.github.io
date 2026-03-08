@@ -1,0 +1,59 @@
+/* Section ไล่สีม่วง */
+.content-section {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #0f0c29,
+    #302b63,
+    #24243e
+);
+}
+
+/* ทำให้ต่อจาก hero แบบ smooth */
+.hero {
+  margin-bottom: 0;
+}
+.promo-section {
+  background: linear-gradient(
+    135deg,
+    #0f0c29,
+    #302b63,
+    #24243e
+  );
+  padding: 120px 0;
+}
+
+.promo-section h2 {
+  letter-spacing: 1px;
+}
+
+.promo-section .btn {
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.promo-section .btn:hover {
+  transform: scale(1.08);
+}
+.portfolio-round{
+    background:#eee;
+    padding:40px;
+    width:700px;
+    margin:auto;
+}
+
+.portfolio-list{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.portfolio-item{
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    color:white;
+    font-weight:500;
+    background: linear-gradient(90deg,#ff8a00,#3a1c9e);
+    text-decoration:none;
+}
